@@ -1,0 +1,18 @@
+
+label{
+    border-left:238.39px;
+}
+img{
+    border-radius:50%;
+    width:150px;
+    height:150px;
+}
+div{
+    text-align: center;
+}
+body{
+ margin-top:10%;
+}
+a{
+    text-underline-offset:none;
+}
